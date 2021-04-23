@@ -48,7 +48,7 @@
 * `photoId` references `Photos` table
 
 
-**** joins table for album photos?
+**** joins table for album photos instead?
 ### `AlbumPhotos`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
