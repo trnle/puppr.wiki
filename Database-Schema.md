@@ -31,6 +31,17 @@
 | updatedAt   | timestamp | not null              |
 * `userId` references `Users` table
 
+### `AlbumPhotos`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| photoId     | int       | not null              |
+| albumId     | int       | not null              |
+| createdAt   | timestamp | not null              |
+| updatedAt   | timestamp | not null              |
+* `photoId` references `Photos` table
+* `albumId` references `Albums` table
+
 ### `Comments`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -43,6 +54,8 @@
 * `userId` references `Users` table
 * `photoId` references `Photos` table
 
+
+<!--- 
 ### `Tags`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -51,4 +64,4 @@
 | photoId     | int       | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
-* `photoId` references `Photos` table
+* `photoId` references `Photos` table--->
