@@ -1,3 +1,4 @@
+<a href="https://ibb.co/71Cvxqx"><img src="https://i.ibb.co/0G2qpxp/Puppr-Schema.png" alt="Puppr-Schema" border="0"></a>
 
 ### `Users`
 | column name    | data type | details               |
