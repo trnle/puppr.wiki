@@ -11,18 +11,19 @@ Puppr, inspired by [Flickr](flickr.com), is a photo sharing website where users 
 ## 2. Hosting on Heroku
 
 ## 3. Photos
-* All users can browse photos
+* Users can browse photos
 
 ## 4. Albums
-* Logged in users can create albums
+* Logged in users can create photo albums
 * Logged in users can add photos to their personal albums
 
 ## 5. Comments
 * Logged in users can comment on photos
 * Logged in users can edit and delete their comments
-* All users can see comments
+* Users can see comments
 
 ## 6. Stretch Goals
+* Search for photos
 * Tags
 * Favorites
 * Follows
