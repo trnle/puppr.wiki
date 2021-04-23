@@ -48,7 +48,7 @@
 * `photoId` references `Photos` table
 
 
-**** joins table for album photos or nah
+**** joins table for album photos?
 ### `AlbumPhotos`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -69,4 +69,4 @@ bonus
 | photoId     | int       | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
-* `photoId` references `Photos` table--->
+* `photoId` references `Photos` table
