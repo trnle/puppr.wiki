@@ -14,12 +14,11 @@ Puppr, inspired by [Flickr](flickr.com), is a photo sharing website where users 
 * Users can browse photos
 
 ## 4. Albums
-* Logged in users can create photo albums
+* Logged in users can create and edit photo albums
 * Logged in users can add photos to their personal albums
 
 ## 5. Comments
-* Logged in users can comment on photos
-* Logged in users can edit and delete their comments
+* Logged in users can create, edit, and delete their comments on photos
 * Users can see comments
 
 ## 6. Stretch Goals
