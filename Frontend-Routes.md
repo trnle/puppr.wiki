@@ -14,19 +14,23 @@ This page displays a login form
 * `POST /logout`
 
 ## `/signup`
-This page displays a sign up form 
+This page displays a sign up form.
 * `GET /signup`
 * `POST /signup`
 
-## `/user`
-This page displays the user's photostream and albums
-* `GET /user`
-This page displays the user's albums
-* `GET /user/albums`
-
+## `/users`
+This page displays the user's profile photostream and albums.
+* `GET /users/:id/photos`
+* `GET /users/:id/albums`
 
 ## `/photos`
-* `/photos/:id`
+This page displays a specific photo that can be edited or deleted.
+* `GET /photos/:id`
+* `POST /photos/:id/edit`
+* `POST /photos/:id/delete`
 
 ## `/albums`
+This page displays a specific album that can be edited or deleted.
 * `GET /albums/:id`
+* `POST /albums/:id/edit`
+* `POST /albums/:id/delete`
