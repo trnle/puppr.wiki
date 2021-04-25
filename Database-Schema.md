@@ -19,7 +19,7 @@
 | title       | string    |                       |
 | caption     | string    |                       |
 | imgURL      | string    | not null              |
-| userId      | int       | not null              |
+| userId      | integer   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 * `userId` references `Users` table
@@ -30,7 +30,7 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | description | string    |                       |
-| userId      | int       | not null              |
+| userId      | integer   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 * `userId` references `Users` table
@@ -39,8 +39,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| photoId     | int       | not null              |
-| albumId     | int       | not null              |
+| photoId     | integer   | not null              |
+| albumId     | integer   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 * `photoId` references `Photos` table
@@ -51,8 +51,8 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | body        | string    | not null              |
-| userId      | int       | not null              |
-| photoId     | int       | not null              |
+| userId      | integer   | not null              |
+| photoId     | integer   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 * `userId` references `Users` table
@@ -64,7 +64,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
-| photoId     | int       | not null              |
+| photoId     | integer   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 * `photoId` references `Photos` table --->
