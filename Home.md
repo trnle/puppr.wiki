@@ -1,5 +1,5 @@
 # Welcome to the Puppr wiki!
-Puppr, inspired by [Flickr](flickr.com), is a photo sharing website centered around dogs. Users can view photos, comment on photos users share, and create their own photo albums for dogs.
+Puppr, inspired by [Flickr](flickr.com), is a photo sharing website centered around dogs. Users can upload and view photos, comment on photos, and create their own photo albums for dogs.
 
 ## [MVP Feature List](https://github.com/trnle/puppr/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
