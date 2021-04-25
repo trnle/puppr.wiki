@@ -16,7 +16,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | string    |                       |
+| title       | string    | not null              |
 | caption     | string    |                       |
 | imgURL      | string    | not null              |
 | userId      | integer   | not null              |
