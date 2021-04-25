@@ -3,18 +3,18 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Photos
 * A logged in user may add, edit, or delete a photo.
-   * POST /api/photos
-   * PUT /api/photos/:id
-   * DELETE /api/photos/:id
+   * `POST /api/photos`
+   * `PUT /api/photos/:id`
+   * `DELETE /api/photos/:id`
 
 ## Comments
 * A logged in user may add, edit, or delete a comment they made on a photo.
-   * POST /api/comment/:photoId
-   * PUT /api/comment/:photoId
-   * DELETE /api/comment/:photoId
+   * `POST /api/comment/:photoId`
+   * `PUT /api/comment/:photoId`
+   * `DELETE /api/comment/:photoId`
 
 ## Albums
 * A logged in user may add, edit, or delete a photo album.
-   * POST /api/albums
-   * PUT /api/albums/:id
-   * DELETE /api/albums/:id
+   * `POST /api/albums`
+   * `PUT /api/albums/:id`
+   * `DELETE /api/albums/:id`
