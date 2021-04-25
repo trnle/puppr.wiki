@@ -1,4 +1,4 @@
-# User-facing routes
+# User-Facing Routes
 
 ## `/`
 This page displays the home explore page with dog photos and navigation to log in and sign up.
