@@ -13,7 +13,6 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Photos
 * A logged in user may view photos, add, edit, or delete a photo uploaded on their account.
-   * `GET /api/explore` ??
    * `GET /api/photos`
    * `GET /api/photos/:id`
    * `POST /api/photos`
