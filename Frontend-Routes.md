@@ -1,7 +1,7 @@
 # User-Facing Routes
 
 ## `/`
-This page displays the home explore page with dog photos and navigation to log in and sign up.
+This page displays the landing page with navigation to log in and sign up.
 * `GET /`
 
 ## `/login`
@@ -17,6 +17,10 @@ This page displays a login form
 This page displays a sign up form.
 * `GET /signup`
 * `POST /signup`
+
+## `/explore`
+This page explores all the photos shared from all users.
+* `GET /explore`
 
 ## `/users`
 This page displays the user's profile photostream and albums.
