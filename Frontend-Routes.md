@@ -1,7 +1,7 @@
 # User-Facing Routes
 
 ## `/`
-This page displays the landing page with navigation to log in and sign up.
+This page displays the splash page with navigation to log in and sign up.
 * `GET /`
 
 ## `/login`
