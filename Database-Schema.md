@@ -3,7 +3,7 @@
 ### `Users`
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
-| id             | integer   | not null, primary key |
+| id             | int       | not null, primary key |
 | firstName      | string    | not null              |
 | lastName       | string    | not null              |
 | username       | string    | not null, unique      |
@@ -15,11 +15,11 @@
 ### `Photos`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
+| id          | int       | not null, primary key |
 | title       | string    | not null              |
 | caption     | string    |                       |
 | imgURL      | string    | not null              |
-| userId      | integer   | not null              |
+| userId      | int       | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 * `userId` references `Users` table
@@ -27,10 +27,10 @@
 ### `Albums`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
+| id          | int       | not null, primary key |
 | name        | string    | not null              |
 | description | string    |                       |
-| userId      | integer   | not null              |
+| userId      | int   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 * `userId` references `Users` table
@@ -38,9 +38,9 @@
 ### `AlbumPhotos`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| photoId     | integer   | not null              |
-| albumId     | integer   | not null              |
+| id          | int       | not null, primary key |
+| photoId     | int       | not null              |
+| albumId     | int       | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 * `photoId` references `Photos` table
@@ -49,10 +49,10 @@
 ### `Comments`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
+| id          | int       | not null, primary key |
 | body        | string    | not null              |
-| userId      | integer   | not null              |
-| photoId     | integer   | not null              |
+| userId      | int       | not null              |
+| photoId     | int       | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 * `userId` references `Users` table
@@ -62,9 +62,9 @@
 ### `Tags`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
+| id          | int       | not null, primary key |
 | name        | string    | not null              |
-| photoId     | integer   | not null              |
+| photoId     | int       | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 * `photoId` references `Photos` table --->
